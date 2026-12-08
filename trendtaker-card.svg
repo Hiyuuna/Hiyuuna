@@ -28,56 +28,46 @@
     <polyline points="6,44 20,31 34,36 58,10" fill="none" stroke="#38d9a9" stroke-width="4.5"/>
   </g>
   <text class="title" x="86" y="62">trendtaker</text>
-  <text class="sub" x="32" y="100">GitHub 트렌드를 매일 수집하고, Lucene으로 검색하는 서비스</text>
+  <text class="sub" x="32" y="100">별 증가량으로 보는 GitHub 프로젝트 트렌드</text>
 
-  <line x1="96" y1="162" x2="752" y2="162" stroke="#30363d" stroke-width="2"/>
+  <line x1="112" y1="162" x2="728" y2="162" stroke="#30363d" stroke-width="2"/>
 
   <g class="fade d1">
-    <rect x="32" y="140" width="128" height="44" rx="10" fill="#161b22" stroke="#30363d"/>
-    <text class="node" x="96" y="167" text-anchor="middle">GitHub API</text>
-    <text class="note" x="96" y="204" text-anchor="middle">검색·리포 정보</text>
+    <rect x="32" y="140" width="160" height="44" rx="10" fill="#161b22" stroke="#30363d"/>
+    <text class="node" x="112" y="167" text-anchor="middle">매일 수집</text>
+    <text class="note" x="112" y="204" text-anchor="middle">GitHub API · 별·포크·이슈</text>
   </g>
   <g class="fade d2">
-    <rect x="196" y="140" width="128" height="44" rx="10" fill="#161b22" stroke="#30363d"/>
-    <text class="node" x="260" y="167" text-anchor="middle">수집</text>
-    <text class="note" x="260" y="204" text-anchor="middle">매일 00:00 UTC</text>
+    <rect x="237" y="140" width="160" height="44" rx="10" fill="#161b22" stroke="#30363d"/>
+    <text class="node" x="317" y="167" text-anchor="middle">일별 스냅샷</text>
+    <text class="note" x="317" y="204" text-anchor="middle">MySQL</text>
   </g>
   <g class="fade d3">
-    <rect x="360" y="140" width="128" height="44" rx="10" fill="#161b22" stroke="#30363d"/>
-    <text class="node" x="424" y="167" text-anchor="middle">MySQL</text>
-    <text class="note" x="424" y="204" text-anchor="middle">일별 스냅샷</text>
+    <rect x="443" y="140" width="160" height="44" rx="10" fill="#161b22" stroke="#30363d"/>
+    <text class="node" x="523" y="167" text-anchor="middle">순위·토픽 분석</text>
+    <text class="note" x="523" y="204" text-anchor="middle">Top-K 힙 · 유니온 파인드</text>
   </g>
   <g class="fade d4">
-    <rect x="524" y="140" width="128" height="44" rx="10" fill="#161b22" stroke="#30363d"/>
-    <text class="node" x="588" y="167" text-anchor="middle">Lucene 인덱스</text>
-    <text class="note" x="588" y="204" text-anchor="middle">BM25 + 별 증가량</text>
-  </g>
-  <g class="fade d5">
-    <rect x="688" y="140" width="128" height="44" rx="10" fill="url(#brand)"/>
-    <text class="node" x="752" y="167" text-anchor="middle" style="fill:#0d1117">검색 API · 웹</text>
-    <text class="note" x="752" y="204" text-anchor="middle">순위·급상승·추이</text>
+    <rect x="648" y="140" width="160" height="44" rx="10" fill="url(#brand)"/>
+    <text class="node" x="728" y="167" text-anchor="middle" style="fill:#0d1117">웹 · CLI</text>
+    <text class="note" x="728" y="204" text-anchor="middle">순위 · 급상승 · 검색</text>
   </g>
 
   <g fill="#38d9a9">
-    <circle r="4" cy="162"><animate attributeName="cx" values="160;196" dur="1.2s" begin="0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" dur="1.2s" begin="0s" repeatCount="indefinite"/></circle>
-    <circle r="4" cy="162"><animate attributeName="cx" values="324;360" dur="1.2s" begin="0.3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" dur="1.2s" begin="0.3s" repeatCount="indefinite"/></circle>
-    <circle r="4" cy="162"><animate attributeName="cx" values="488;524" dur="1.2s" begin="0.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" dur="1.2s" begin="0.6s" repeatCount="indefinite"/></circle>
-    <circle r="4" cy="162"><animate attributeName="cx" values="652;688" dur="1.2s" begin="0.9s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" dur="1.2s" begin="0.9s" repeatCount="indefinite"/></circle>
+    <circle r="4" cy="162"><animate attributeName="cx" values="192;237" dur="1.2s" begin="0.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" dur="1.2s" begin="0.0s" repeatCount="indefinite"/></circle>
+    <circle r="4" cy="162"><animate attributeName="cx" values="397;443" dur="1.2s" begin="0.3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" dur="1.2s" begin="0.3s" repeatCount="indefinite"/></circle>
+    <circle r="4" cy="162"><animate attributeName="cx" values="603;648" dur="1.2s" begin="0.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" dur="1.2s" begin="0.6s" repeatCount="indefinite"/></circle>
   </g>
 
   <line x1="32" y1="226" x2="808" y2="226" stroke="#21262d"/>
 
   <g class="fade d6">
-    <text class="big" x="32" y="256">매일 자동 수집</text>
-    <text class="small" x="32" y="276">자동 배포 · 실패 시 롤백 · 일일 백업</text>
+    <text class="big" x="32" y="256">운영</text>
+    <text class="small" x="32" y="276">자동 배포·롤백 · 매일 백업 · 복구 리허설</text>
   </g>
   <g class="fade d7">
-    <text class="big" x="300" y="256">랭킹 비교</text>
-    <text class="small" x="300" y="276">글자 일치(BM25) vs 별 증가량 반영</text>
-  </g>
-  <g class="fade d8">
-    <text class="big" x="568" y="256">nDCG@10 0.913</text>
-    <text class="small" x="568" y="276">질의 15개 · AI 7종 교차채점</text>
+    <text class="big" x="443" y="256">자동화 테스트 136개</text>
+    <text class="small" x="443" y="276">수집 · 순위 · 검색 검증</text>
   </g>
 
   <g class="fade d9">
