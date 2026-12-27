@@ -4,7 +4,7 @@ Hi, I'm Hiyuuna.
 ### Projects
 
 <a href="https://github.com/Hiyuuna/trendtaker">
-  <img src="./trendtaker-badge.svg" alt="trendtaker, GitHub 트렌드 순위" height="28">
+  <img src="./trendtaker-badge.svg" alt="trendtaker, GitHub 트렌드 순위" height="22">
 </a>
 
 :paperclip: [trendtaker](https://github.com/Hiyuuna/trendtaker) — GitHub 리포 지표를 매일 쌓아, 기간별 순위·급상승·토픽 흐름을 만들어 내는 서비스  
