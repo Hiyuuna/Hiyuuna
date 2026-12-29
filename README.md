@@ -8,6 +8,7 @@ Hi, I'm Hiyuuna.
 </a>
 
 :paperclip: [trendtaker](https://github.com/Hiyuuna/trendtaker) — GitHub 리포 지표를 매일 쌓아, 기간별 순위·급상승·토픽 흐름을 만들어 내는 서비스  
+:paperclip: [trendtaker 맥 앱](https://apps.apple.com/kr/app/trendtaker/id6844363019?mt=12) — 메뉴바에서 보는 GitHub 트렌드 순위, Mac App Store 출시  
 :paperclip: 쏙페이(SsokPay) — 중복과 누락 없이 처리되는 간편결제 서비스
 
 ### Site
