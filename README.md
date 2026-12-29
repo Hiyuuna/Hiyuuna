@@ -3,11 +3,7 @@ Hi, I'm Hiyuuna.
 
 ### Projects
 
-<a href="https://github.com/Hiyuuna/trendtaker">
-  <img src="./trendtaker-badge.svg" alt="trendtaker, GitHub 트렌드 순위" height="22">
-</a>
-
-:paperclip: [trendtaker](https://github.com/Hiyuuna/trendtaker) — GitHub 리포 지표를 매일 쌓아, 기간별 순위·급상승·토픽 흐름을 만들어 내는 서비스  
+:paperclip: [trendtaker](https://github.com/Hiyuuna/trendtaker) — GitHub 리포 지표를 매일 쌓아, 기간별 순위, 급상승, 토픽 흐름을 만들어 내는 서비스  
 &emsp;&ensp;<img src="./trendtaker-app-icon.png" alt="" height="18" align="center"> [macOS app](https://apps.apple.com/kr/app/trendtaker/id6844363019?mt=12) (Mac App Store)  
 :paperclip: 쏙페이(SsokPay) — 중복과 누락 없이 처리되는 간편결제 서비스
 

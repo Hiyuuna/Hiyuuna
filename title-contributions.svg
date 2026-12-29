@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="142" height="30" viewBox="0 0 142 30" role="img" aria-label="Contributions">
+  <rect x="0.75" y="0.75" width="140.5" height="28.5" rx="8" fill="#7357dc" stroke="#7357dc" stroke-width="1.5"/>
+  <g transform="translate(10 7)" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="4" cy="3" r="2"/><circle cx="4" cy="13" r="2"/><circle cx="12.500" cy="9" r="2"/><path d="M4 5v6M4 5c.500 3 3 4 6.500 4"/>
+  </g>
+  <text x="34" y="20" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#ffffff">Contributions</text>
+</svg>
