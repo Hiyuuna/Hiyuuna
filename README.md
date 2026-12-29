@@ -9,6 +9,7 @@ Hi, I'm Hiyuuna.
 
 ### Site
 
+:paperclip: [trendtaker.dev](https://trendtaker.dev) — GitHub 트렌드 순위 (Korean, English)  
 :paperclip: [hiyuuna.github.io](https://hiyuuna.github.io) — 프로젝트 소개와 앱 지원 페이지
 
 ### Contributions
