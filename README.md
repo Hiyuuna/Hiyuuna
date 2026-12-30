@@ -7,6 +7,13 @@ Hi, I'm Hiyuuna.
 &emsp;&ensp;<img src="./trendtaker-app-icon.png" alt="" height="18" align="center"> [macOS app](https://apps.apple.com/kr/app/trendtaker/id6844363019?mt=12) (Mac App Store)  
 :paperclip: 쏙페이(SsokPay) — 중복과 누락 없이 처리되는 간편결제 서비스
 
+### Building
+
+:paperclip: 리카(RICA) — 규정을 물으면 근거를 찾아 계산해 주는 AI 에이전트 (Rule Inquiry and Calculation Agent) 
+
+
+
+
 ### Site
 
 :paperclip: [trendtaker.dev](https://trendtaker.dev) — GitHub 트렌드 순위 (Korean, English)  
