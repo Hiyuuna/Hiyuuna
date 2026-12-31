@@ -9,7 +9,7 @@ Hi, I'm Hiyuuna.
 
 ### Building
 
-:paperclip: <picture><source media="(prefers-color-scheme: dark)" srcset="./rica-crow-eye-dark-glow.svg"><img src="./rica-crow-eye-glow.svg" alt="" height="20" align="absmiddle"></picture> 리카(RICA) — 규정을 물으면 근거를 찾아 계산해 주는 AI 에이전트 (Rule Inquiry and Calculation Agent)
+:paperclip: <picture><source media="(prefers-color-scheme: dark)" srcset="./rica-crow-eye-dark-glow.svg"><img src="./rica-crow-eye-glow.svg" alt="" height="20" align="absmiddle"></picture> 리카(RICA) — 규정을 물으면 근거를 찾아 계산해 주는 AI 에이전트 (Regulation Inquiry and Calculation Agent)
 
 
 
